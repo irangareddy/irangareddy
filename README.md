@@ -14,15 +14,15 @@ Product engineer: jack of all trades, master of Apple platforms. I ship across i
 
 | Public Footprint | Recent Activity | Public Languages |
 | --- | --- | --- |
-| 📦 **125** public repos | 🔥 **8,060** commits | ![Python](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%2028.6%25) |
-| ⭐ **33** stars on public projects | 🔀 **3,354** pull requests | ![Swift](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23F05138&message=Swift%2023.8%25) |
-| 👥 **61** followers | 📝 **1,471** issues | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%209.5%25) |
-| 🕰️ **6** years on GitHub | ⚡ **12,892** tracked contributions | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%209.5%25) |
+| 📦 **125** public repos | 🔥 **8,129** commits | ![Python](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233572A5&message=Python%2028.6%25) |
+| ⭐ **34** stars on public projects | 🔀 **3,375** pull requests | ![Swift](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23F05138&message=Swift%2023.8%25) |
+| 👥 **61** followers | 📝 **1,472** issues | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%209.5%25) |
+| 🕰️ **6** years on GitHub | ⚡ **12,983** tracked contributions | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%209.5%25) |
 |  |  | ![Jupyter Notebook](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23DA5B0B&message=Jupyter%20Notebook%209.5%25) |
 
 ## Featured Projects
 
-- [wishper-app](https://github.com/irangareddy/wishper-app) · Swift · 2 stars
+- [wishper-app](https://github.com/irangareddy/wishper-app) · Swift · 3 stars
   Native macOS voice-to-text with LLM cleanup, powered by MLX. Free, open-source alternative to Wispr Flow.
 - [skills](https://github.com/irangareddy/skills) · Python
   General agent skills (Claude Code, Codex, Pi): GitHub project board, memory, OpenClaw.
